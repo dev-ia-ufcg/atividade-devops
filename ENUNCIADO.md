@@ -1,6 +1,6 @@
 # Atividade prática: Pipeline quebrado
 
-**Individual. Entrega: URL do seu repositório no Moodle até a data indicada lá.**
+**Individual. Entrega: URL do seu repositório no forms.**
 
 ## Contexto
 
